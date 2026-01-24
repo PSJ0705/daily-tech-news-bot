@@ -35,13 +35,10 @@
 
 
 
-# ---
-
-
 
 # \## 기술 스택 (Tech Stack)
 
-# 
+
 
 # \* Language: Python 3.x
 
@@ -57,21 +54,32 @@
 
 # \* Infrastructure: Discord Webhook
 
-# 
 
 # ---
 
-# 
+
 
 # \## 설치 및 실행 방법 (How to Run)
 
-# 
 
 # 1\. 프로젝트 클론
 
-# ```bash
 
 # git clone \[https://github.com/본인아이디/daily-tech-news-bot.git](https://github.com/본인아이디/daily-tech-news-bot.git)
 
 # cd daily-tech-news-bot
+
+
+# 가상환경 생성 (권장)
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# 라이브러리 설치
+pip install -r requirements.txt
+
+GEMINI_API_KEY=여기에_구글_API키_입력
+DISCORD_WEBHOOK_URL=여기에_디스코드_웹훅_URL_입력
+
+# 실행
+python main.py
 
