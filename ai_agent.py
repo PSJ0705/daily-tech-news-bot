@@ -2,6 +2,8 @@ import os
 from dotenv import load_dotenv
 import google.generativeai as genai
 
+#AI에게 텍스트를 주면 요약해주는 역할
+
 load_dotenv()
 
 API_key = os.getenv("GEMINI_API_KEY")
