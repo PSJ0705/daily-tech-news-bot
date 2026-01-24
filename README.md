@@ -1,4 +1,4 @@
-# \# Daily Tech News AI Bot
+# Daily Tech News AI Bot
 
 
 
@@ -10,7 +10,7 @@
 
 
 
-# \##실행 결과
+# 실행 결과
 
 
 
@@ -22,7 +22,7 @@
 
 
 
-# \##주요 기능
+# \주요 기능
 
 
 1\.  자동 수집 (Crawler): Hacker News API를 연동하여 실시간 상위 인기 뉴스 URL을 수집합니다.
@@ -36,7 +36,7 @@
 
 
 
-# \## 기술 스택 (Tech Stack)
+# 기술 스택 (Tech Stack)
 
 
 
@@ -62,7 +62,7 @@ Infrastructure: Discord Webhook
 \# 설치 및 실행 방법 (How to Run)
 
 
-1\. 프로젝트 클론
+1. 프로젝트 클론
 
 
 git clone \[https://github.com/본인아이디/daily-tech-news-bot.git](https://github.com/본인아이디/daily-tech-news-bot.git)
