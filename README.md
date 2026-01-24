@@ -22,7 +22,8 @@
 
 # 
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/501a2734-826a-4b6e-882c-1fb2b6cae09c" />
+![Uploading image.png…]()
+
 
 
 # 
