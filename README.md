@@ -22,7 +22,8 @@
 
 # 
 
-# \*(여기에 디스코드 알림이 온 핸드폰 화면이나 PC 화면 캡처를 넣어주세요)\*
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/501a2734-826a-4b6e-882c-1fb2b6cae09c" />
+
 
 # 
 
